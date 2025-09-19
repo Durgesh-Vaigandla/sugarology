@@ -29,7 +29,7 @@ const Header = () => {
               height={40}
             />
             <span className="text-2xl font-serif font-bold text-primary-dark">
-              Sugarology
+              Sugar-o-logy
             </span>
           </Link>
 

@@ -23,7 +23,7 @@ export const products: Product[] = [
   },
   {
     slug: "cake-brownies-9",
-    name: "Cake Brownies (Box of 9 pcs)",
+    name: "Cakey Brownies (Box of 9 pcs)",
     price: "₹450",
     priceValue: 450,
     category: "Brownies",
@@ -177,12 +177,12 @@ export const products: Product[] = [
       "A beautiful swirl of vanilla and chocolate cake, baked together for a stunning marbled effect. Moist, fluffy, and perfect with tea. (~300 g).",
   },
   {
-    slug: "dense-chocolate-tea-cake-300g",
-    name: "Dense Chocolate Tea Cake (300 g)",
+    slug: "dense-chocolate-cake-300g",
+    name: "Dense Chocolate Cake (300 g)",
     price: "₹260 (300 g)",
     priceValue: 260,
     category: "Tea Cakes",
-    image: "/assets/Dense chocolate.png",
+    image: "/assets/Choclate Dense Cake.jpg",
     description:
       "Rich and moist chocolate cake with a dense, melt-in-your-mouth crumb. A delightful everyday indulgence. (~300 g).",
   },
@@ -219,11 +219,11 @@ export const products: Product[] = [
       "A delightful combination of moist vanilla and rich chocolate cake, layered with creamy frosting. A classic favorite for all occasions. Pricing varies by size and design.",
   },
   {
-    slug: "chilli-cheese-cake",
-    name: "Chilli Cheese Cake",
+    slug: "chilli-cheese-cookies",
+    name: "Chilli Cheese Cookies",
     price: "Starting at ₹500",
     priceValue: 500,
-    category: "Cakes",
+    category: "Cookies",
     image: "/assets/Chilli-Chese-Cakes.jpg",
     description:
       "A bold fusion cake — creamy cheesecake with a spicy chilli twist. A one-of-a-kind adventurous treat. Pricing varies by size and design.",
@@ -234,7 +234,7 @@ export const products: Product[] = [
     price: "Starting at ₹500",
     priceValue: 500,
     category: "Cakes",
-    image: "/assets/Biscoff Chocolate.jpg",
+    image: "/assets/Biscoff Cake.jpg",
     description:
       "Layers of moist cake paired with luscious Biscoff spread and cream. Sweet, spiced, and irresistible. Pricing varies by size and design.",
   },

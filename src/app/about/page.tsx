@@ -22,7 +22,7 @@ export default function AboutPage() {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-black/20 z-10"></div>
         <div className="relative z-20 text-white">
-          <h1 className="text-5xl md:text-7xl font-bold font-serif mb-4">
+          <h1 className="text-5xl md:text-7xl font-bold font-serif mb-4 text-white">
             Our Story
           </h1>
           <p className="text-xl md:text-2xl max-w-3xl mx-auto leading-relaxed">
@@ -166,7 +166,7 @@ export default function AboutPage() {
           </p>
           <Link
             href="/products"
-            className="px-10 py-4 bg-primary-dark text-white font-bold rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105 text-lg"
+            className="px-10 py-4 bg-primary-dark text-gray font-bold rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105 text-lg"
           >
             Explore Our Products
           </Link>

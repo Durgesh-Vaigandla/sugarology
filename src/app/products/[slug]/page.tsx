@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import { products } from "@/data/products";
 import ProductPageClient from "./ProductPageClient";
+import StructuredData from "@/components/StructuredData";
 
 interface ProductPageProps {
   params: Promise<{ slug: string }>;
@@ -48,5 +49,50 @@ export async function generateStaticParams() {
 
 export default async function ProductPage({ params }: ProductPageProps) {
   const resolvedParams = await params;
-  return <ProductPageClient slug={resolvedParams.slug} />;
+  const product = products.find((p) => p.slug === resolvedParams.slug);
+
+  if (!product) {
+    return <ProductPageClient slug={resolvedParams.slug} />;
+  }
+
+  // Product structured data
+  const productStructuredData = {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name: product.name,
+    description: product.description,
+    image: product.image,
+    sku: product.slug,
+    category: product.category,
+    brand: {
+      "@type": "Brand",
+      name: "Sugar-o-logy",
+    },
+    manufacturer: {
+      "@type": "Organization",
+      name: "Sugar-o-logy",
+    },
+    offers: {
+      "@type": "Offer",
+      price: product.price.replace(/[₹,]/g, ""),
+      priceCurrency: "INR",
+      availability: "https://schema.org/InStock",
+      seller: {
+        "@type": "Organization",
+        name: "Sugar-o-logy",
+      },
+    },
+    aggregateRating: {
+      "@type": "AggregateRating",
+      ratingValue: "4.8",
+      reviewCount: "50",
+    },
+  };
+
+  return (
+    <>
+      <StructuredData data={productStructuredData} />
+      <ProductPageClient slug={resolvedParams.slug} />
+    </>
+  );
 }

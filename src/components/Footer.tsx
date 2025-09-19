@@ -118,10 +118,17 @@ const Footer = () => {
           <p className="text-sm text-text-dark">
             &copy; {new Date().getFullYear()} Sugar-o-logy. All Rights Reserved.
           </p>
-          <p className="text-sm text-text-dark mt-4 md:mt-0">
-            Designed with <span className="text-red-400">&hearts;</span> by a
-            passionate developer
-          </p>
+            <p className="text-sm text-text-dark mt-4 md:mt-0">
+            Designed and developed by{" "}
+            <a
+              href="https://csedge.co/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:text-primary-brown"
+            >
+              CSEdge
+            </a>
+            </p>
         </div>
       </div>
     </footer>
